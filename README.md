@@ -37,7 +37,7 @@ A passionate developer from Pune, Maharashtra
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=swarnimsurvase14&show_icons=true&theme=tokyonight" height="180" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=swarnimsurvase14&layout=compact&theme=tokyonight" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swarnimsurvase14&layout=compact&theme=tokyonight&hide=jupyter%20notebook" />
 </p>
 
 

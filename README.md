@@ -31,13 +31,17 @@ A passionate developer from Pune, Maharashtra
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
 <p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=swarnimsurvase14&show_icons=true&theme=tokyonight&hide_border=true"
     height="180"
   />
-  <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=swarnimsurvase14&layout=compact&theme=tokyonight&hide_border=true"
     height="180"
   />
 </p>
+
